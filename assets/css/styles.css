@@ -1,0 +1,12 @@
+h1 {
+  color: black;
+}
+
+img:hover {
+  filter: grayscale(999%);
+}
+
+#letras:hover {
+  color: var(--bs-primary);
+}
+
